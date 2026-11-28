@@ -1,0 +1,17 @@
+# One candidate company name per line.
+# Blank lines and lines starting with '#' are ignored.
+# Aim for 8–15 names. Fewer than 6 makes the model unstable;
+# more than ~20 makes the survey unwieldy unless you use balanced pairing.
+
+Lumen
+Northstar
+Kestrel
+Forge
+Beacon
+Halcyon
+Atlas
+Verity
+Cinder
+Ember
+Helix
+Tessera

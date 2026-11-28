@@ -1,0 +1,69 @@
+# =============================================================================
+# Naming Your Company — survey + Bradley-Terry analysis configuration
+# =============================================================================
+# Edit this file before running generate_survey.py or analyze.py.
+# Each key is documented inline. Defaults assume ~12 candidate names and ~50 respondents.
+
+project:
+  # Used in titles, filenames, and the standalone HTML survey header.
+  name: "Acme AI"
+  # One-line description shown to survey respondents (keeps them oriented).
+  tagline: "Help us pick our company name."
+
+names:
+  # Path (relative to repo root) to a plain-text file with one candidate name per line.
+  # Lines starting with '#' are ignored.
+  file: "names.txt"
+
+pairing:
+  # "all_pairs" = round-robin (every respondent sees every pair).
+  #   Pros: simplest to analyze, each respondent contributes to every pair.
+  #   Cons: with N names, each respondent answers C(N,2) = N*(N-1)/2 questions.
+  #         (10 names → 45 questions, 15 names → 105 questions — too long.)
+  #
+  # "balanced" = each respondent sees a random subset of `pairs_per_respondent`
+  #              pairs, sampled to keep coverage roughly equal across all pairs
+  #              (a practical balanced incomplete block design).
+  #   Pros: short, friendly survey; scales to many candidate names.
+  #   Cons: requires more respondents to converge; needs ≥ min_coverage per pair.
+  strategy: "balanced"
+
+  # Used only when strategy = "balanced":
+  pairs_per_respondent: 12   # how many head-to-head questions each person answers
+  min_coverage: 5            # warn if any pair is seen by fewer than this many respondents
+  expected_respondents: 50   # used to plan coverage and warn if N is too low
+
+  # Randomize the within-question order of (name_a, name_b) per respondent
+  # to avoid order/position bias. Recommended: true.
+  randomize_within_pair: true
+
+  # Randomize the order in which pairs are shown to each respondent. Recommended: true.
+  shuffle_pair_order: true
+
+survey:
+  # Where to write the generated survey artifacts.
+  output_dir: "outputs/survey"
+
+  # Which formats to generate. Set any to false to skip.
+  formats:
+    google_forms_csv: true     # CSV ready to paste into Google Forms via the import-from-Sheets workaround
+    qualtrics_txt: true        # Qualtrics "Advanced Format" text block
+    typeform_txt: true         # Typeform paste-friendly format (AI creator, manual, or API)
+    standalone_html: true      # zero-dependency HTML survey (respondents export CSV at the end)
+    pairs_json: true           # raw JSON of the pair list (for custom integrations)
+    pairs_csv: true            # raw CSV of the pair list (canonical reference)
+
+analysis:
+  # Where to write rankings, plots, and the HTML report.
+  output_dir: "outputs/analysis"
+
+  # Bootstrap iterations for confidence intervals. 1000 is the conventional minimum;
+  # 5000 is more stable for n_names > ~12 but takes longer.
+  bootstrap_iterations: 1000
+
+  # Random seed for bootstrap reproducibility. Set to null for fresh randomness each run.
+  random_seed: 42
+
+  # Generate both static (matplotlib PNG) and interactive (Plotly HTML) plots.
+  static_plots: true
+  interactive_plots: true

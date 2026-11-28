@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# uv lock file is committed for reproducibility; the local cache is not
+.uv/
+
+# Outputs (keep examples/ but ignore live runs)
+outputs/
+!examples/outputs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Real client/company runs and reports stay local (never commit them)
+Report for */
+Report for *.zip
+clients/

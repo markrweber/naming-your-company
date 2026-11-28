@@ -1,0 +1,60 @@
+[project]
+name = "naming-your-company"
+version = "1.0.0"
+description = "Pairwise survey + Bradley-Terry toolkit for picking a company name"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Mark Weber", email = "mark@indiprojects.com" },
+]
+requires-python = ">=3.10"
+keywords = ["bradley-terry", "survey", "naming", "branding", "pairwise-comparison"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "plotly>=5.20",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+    "python-whois>=0.9",  # used by tools/check_domains.py as a fallback when system `whois` is unavailable
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.5",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+generate-survey = "generate_survey:main"
+analyze-naming = "analyze:main"
+
+[project.urls]
+Homepage = "https://github.com/markweber/naming-your-company"
+Issues = "https://github.com/markweber/naming-your-company/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # line length handled by formatter

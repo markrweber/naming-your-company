@@ -1,0 +1,7 @@
+respondent_id,pair_id,name_a,name_b,winner
+r-1,0,Atlas,Beacon,Atlas
+r-1,1,Atlas,Cinder,Atlas
+r-1,2,Atlas,Ember,Atlas
+r-2,0,Atlas,Beacon,Beacon
+r-2,5,Beacon,Cinder,Beacon
+r-3,12,Forge,Halcyon,Halcyon
