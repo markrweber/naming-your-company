@@ -234,28 +234,23 @@ domains, in trademark filings. Begin with the end in mind.
 We judge candidates against five principles. The full rubric lives in
 `prompts/name_generation_prompt.md`; here's the short form:
 
-1. **Memorable.** Distinctive and sticky. Beware clichés — `-ly`, `-ai`,
-   `-ify`, `-mind`, `-gpt`, `-bot`, `Neural-/Cognitive-/Intelli-` prefixes
-   blur together in a crowded field. Not disqualifying, but a name that leans
-   on one has to earn its keep some other way.
+1. **Memorable.** Distinctive and sticky. Beware clichés (`-ly`, `-ai`,
+   `-ify`, `-mind`, `-gpt`, `-bot`, `Neural-/Intelli-` prefixes); they blur
+   together in a crowded field.
 2. **Accessible.** Sayable and spellable without explanation. A stranger
-   repeats it after hearing it once; a journalist on a phone call can type
-   it; 1–3 syllables; no special characters or mid-word capitals; nothing
-   awkward in Spanish, Mandarin, French, German, Arabic, Hindi, Portuguese,
-   or Japanese.
+   repeats it after hearing it once; a journalist types it from a phone call;
+   1–3 syllables ideally; beware special characters or mid-word capitals;
+   nothing awkward in major languages.
 3. **Extendable.** Reflects the value proposition without boxing you in.
-   Brandable, not descriptive — strong brands start abstract enough to grow
+   Brandable, not descriptive; strong brands start abstract enough to grow
    into.
 4. **Available.** A clean `.ai` or `.com` (equally good today for an AI
    company), and ideally clear of trademark conflicts in your category.
-   Trademark clearance is advisable rather than disqualifying — plenty of
-   companies coexist with distant-category namesakes — but check before you
-   commit.
-5. **Searchable.** The new SEO is being retrievable inside an LLM.
-   Real-word names ("Bridge", "Data", "Build") collide with generic queries;
-   invented words, borrowings, and compounds hold the result. Search the
-   candidate in ChatGPT, Perplexity, and Google AI Mode — if the top results
-   aren't you, you have a problem.
+   Trademark clearance is advisable rather than disqualifying, but check
+   before you commit.
+5. **Searchable.** Retrievable in ChatGPT, Perplexity and Google AI Mode.
+   Real-word names ("Bridge", "Data") collide with generic queries; invented
+   words, borrowings and compounds hold the result.
 
 Why pairwise comparisons? **Forced choice between two names is the
 highest-signal, lowest-effort thing you can ask a respondent.** Asking "rate

@@ -57,31 +57,29 @@ of times in:
 
 Judge every candidate against these five principles:
 
-1. MEMORABLE. Distinctive and sticky. Beware clichés — -ly, -ai, -ify,
-   -mind, -gpt, -bot, and Neural-/Cognitive-/Intelli- prefixes blur together
-   in a crowded field. Not disqualifying, but a name that leans on one must
-   earn its place some other way.
+1. MEMORABLE. Distinctive and sticky. Beware clichés (-ly, -ai, -ify,
+   -mind, -gpt, -bot, Neural-/Intelli- prefixes); they blur together in a
+   crowded field.
 
-2. ACCESSIBLE. Sayable and spellable without explanation. A stranger should
-   repeat it after hearing it once; a journalist on a call should know how
-   to type it. 1–3 syllables, ≤ 10 characters preferred. No special
-   characters, forced mid-word capitalization, or diacritics. Nothing
-   offensive or awkward in Spanish, Mandarin, French, German, Arabic, Hindi,
-   Portuguese, or Japanese — flag it if unsure.
+2. ACCESSIBLE. Sayable and spellable without explanation. A stranger repeats
+   it after hearing it once; a journalist types it from a phone call; 1–3
+   syllables ideally (≤ 10 characters preferred); beware special characters
+   or mid-word capitals; nothing awkward in major languages (flag it if
+   unsure).
 
-3. EXTENDABLE. Reflects the value proposition without boxing the company in.
-   Brandable, not descriptive: "AICustomerSuccess.com" tells you what the
-   company does and signals it has no money for a real name.
+3. EXTENDABLE. Reflects the value proposition without boxing you in.
+   Brandable, not descriptive; strong brands start abstract enough to grow
+   into. ("AICustomerSuccess.com" tells you what the company does and
+   signals it has no money for a real name.)
 
 4. AVAILABLE. A clean .ai or .com (equally good today for an AI company), and
-   ideally clear of trademark conflicts in the relevant category. Flag names
-   strongly associated with another tech company. Trademark clearance is
-   advisable, not disqualifying.
+   ideally clear of trademark conflicts in your category. Trademark clearance
+   is advisable rather than disqualifying, but check before you commit. Flag
+   names strongly associated with another tech company.
 
-5. SEARCHABLE. Retrievable and unambiguous when typed into ChatGPT,
-   Perplexity, Gemini, or Google AI Mode. Real-word names ("Bridge", "Data",
-   "Build") collide with generic queries; lean toward made-up words, foreign
-   borrowings, or compounds.
+5. SEARCHABLE. Retrievable in ChatGPT, Perplexity and Google AI Mode.
+   Real-word names ("Bridge", "Data") collide with generic queries; invented
+   words, borrowings and compounds hold the result.
 
 # Brainstorming menu — produce candidates across these strategies
 
